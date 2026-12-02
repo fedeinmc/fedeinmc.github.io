@@ -1,0 +1,18 @@
+---
+layout: default
+---
+<div class="about">
+  <img src="{{ '/assets/img/profile.jpg' | relative_url }}" alt="Fede">
+  <p>{{ site.description }}</p>
+</div>
+
+<ul class="post-list">
+  {% for post in site.posts %}
+  <li>
+    <a href="{{ post.url | relative_url }}">
+      <span class="post-title">{{ post.title }}</span>
+      <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%e %b %Y" }}</time>
+    </a>
+  </li>
+  {% endfor %}
+</ul>
