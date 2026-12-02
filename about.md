@@ -1,19 +1,27 @@
 ---
 layout: default
-title: À propos
+title: About
 ---
-<div class="about-page">
-  <img src="{{ '/assets/img/profile.jpg' | relative_url }}" alt="Fede" class="about-photo">
-  <h1>Salut, moi c'est Fede 👋</h1>
-  <p>Étudiant en Master à l'<strong>École 2600</strong> et alternant chez <strong>ATS Monaco Consulting</strong>, basé à Monaco.</p>
-  <p>Ce blog est un carnet de notes techniques : des choses que j'apprends, des problèmes que je résous, des outils que je découvre. J'écris surtout pour clarifier mes idées, et si ça peut servir à quelqu'un d'autre, tant mieux.</p>
+<section class="about-page">
+  <div class="about-header">
+    <img src="{{ '/assets/img/profile.jpg' | relative_url }}" alt="Fede" class="about-photo">
+    <div>
+      <h1>Fede</h1>
+      <p class="about-subtitle">Monaco</p>
+    </div>
+  </div>
+
+  <div class="about-body">
+    <p>Master's student at <a href="https://ecole2600.com" target="_blank" rel="noopener">Ecole 2600</a>. Currently working as an apprentice at <a href="https://ats.mc" target="_blank" rel="noopener">ATS Monaco Consulting</a>.</p>
+    <p>This is where I write about technical problems I solve and tools I work with. Nothing more.</p>
+  </div>
 
   <div class="about-logos">
-    <a href="https://www.ats-monaco.com" target="_blank" rel="noopener">
+    <a href="https://ats.mc" target="_blank" rel="noopener">
       <img src="{{ '/assets/img/ats.png' | relative_url }}" alt="ATS Monaco Consulting">
     </a>
     <a href="https://ecole2600.com" target="_blank" rel="noopener">
-      <img src="{{ '/assets/img/ecole2600.png' | relative_url }}" alt="École 2600">
+      <img src="{{ '/assets/img/ecole2600.png' | relative_url }}" alt="Ecole 2600">
     </a>
   </div>
-</div>
+</section>

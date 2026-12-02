@@ -1,44 +1,36 @@
 ---
 layout: post
-title: "Premier article : bienvenue"
+title: "First post"
 date: 2026-12-02
 tags: [meta]
 ---
 
-Bienvenue sur mon blog. J'y partagerai des notes techniques, des retours d'expérience et des trucs que j'aurais aimé trouver plus tôt.
+This blog documents technical problems and their solutions. Posts are written in Markdown and published through GitHub.
 
-## Pourquoi ce blog
+## Publishing
 
-Écrire oblige à clarifier ses idées. Et si ça peut aider quelqu'un d'autre au passage, c'est tout bénef.
-
-## Comment ça marche
-
-Chaque article est un fichier Markdown dans `_posts/`. Le nommage suit la convention Jekyll :
+Each post is a Markdown file in `_posts/`. Naming convention:
 
 ```
-YYYY-MM-DD-titre-de-larticle.md
+YYYY-MM-DD-title.md
 ```
 
-L'en-tête ressemble à ça :
+Front matter:
 
 ```yaml
 ---
 layout: post
-title: "Titre de l'article"
+title: "Title"
 date: 2026-12-02
 tags: [python, devops]
 ---
 ```
 
-Ensuite, on écrit en Markdown normal. Les blocs de code sont colorés automatiquement :
+Code blocks are syntax-highlighted automatically:
 
 ```python
-def bonjour():
-    print("Salut depuis Monaco 🌊")
+def main():
+    print("running")
 ```
 
-On pousse sur GitHub, et c'est en ligne.
-
-## À bientôt
-
-Le prochain article arrivera vite. Stay tuned.
+Push to `main`. The site rebuilds.

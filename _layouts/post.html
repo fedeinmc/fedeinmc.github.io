@@ -1,10 +1,10 @@
 ---
 layout: default
 ---
-<article>
+<article class="post">
   <header class="post-header">
+    <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%Y-%m-%d" }}</time>
     <h1>{{ page.title }}</h1>
-    <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%e %B %Y" }}</time>
     {% if page.tags.size > 0 %}
     <div class="tags">
       {% for tag in page.tags %}
@@ -16,4 +16,7 @@ layout: default
   <div class="post-content">
     {{ content }}
   </div>
+  <footer class="post-footer">
+    <a href="{{ '/' | relative_url }}">&larr; Back</a>
+  </footer>
 </article>

@@ -1,18 +1,15 @@
 ---
 layout: default
 ---
-<div class="about">
-  <img src="{{ '/assets/img/profile.jpg' | relative_url }}" alt="Fede">
-  <p>Alternant chez <strong>ATS Monaco Consulting</strong> · Étudiant en Master à l'<strong>École 2600</strong></p>
-</div>
-
-<ul class="post-list">
-  {% for post in site.posts %}
-  <li>
-    <a href="{{ post.url | relative_url }}">
-      <span class="post-title">{{ post.title }}</span>
-      <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%e %b %Y" }}</time>
-    </a>
-  </li>
-  {% endfor %}
-</ul>
+<section class="home">
+  <ul class="post-list">
+    {% for post in site.posts %}
+    <li>
+      <a href="{{ post.url | relative_url }}">
+        <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%Y-%m-%d" }}</time>
+        <span class="post-title">{{ post.title }}</span>
+      </a>
+    </li>
+    {% endfor %}
+  </ul>
+</section>
